@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Cinzel, Cinzel_Decorative } from "next/font/google";
 import "./globals.css";
 
@@ -19,7 +19,16 @@ const cinzelDecorative = Cinzel_Decorative({
 export const metadata: Metadata = {
   title: "Magic 8 Ball",
   description: "Ask the mystical Magic 8 Ball your burning questions",
-};
+  icons: {
+    apple: '/App-icon-8ball.png',
+  },
+}
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 1,
+}
 
 export default function RootLayout({
   children,
